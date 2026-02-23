@@ -1,16 +1,80 @@
-# React + Vite
+# ⚛️ React Hooks Practice
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A hands-on React project demonstrating core React Hooks concepts including:
 
-Currently, two official plugins are available:
+- useState
+- useEffect
+- useRef
+- useContext
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This project is built for learning, deep understanding, and frontend interview preparation.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Features
 
-## Expanding the ESLint configuration
+✅ Counter using useState  
+✅ API Fetching using useEffect  
+✅ Render count tracking using useRef  
+✅ Timer using useRef  
+✅ Global state management using useContext  
+✅ Avoiding infinite loops  
+✅ Proper dependency handling  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+
+- React.js
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+
+---
+
+## 📚 Hooks Covered
+
+### 1️⃣ useState
+- Managing local component state
+- Functional updates (`prev => prev + 1`)
+- Avoiding stale state issues
+
+---
+
+### 2️⃣ useEffect
+- Fetching API data
+- Dependency array usage
+- Preventing infinite loops
+- Cleanup functions
+- Understanding render lifecycle
+
+---
+
+### 3️⃣ useRef
+- Persisting mutable values without re-render
+- Accessing DOM elements
+- Storing interval IDs
+- Tracking previous values
+- Counting component renders
+
+---
+
+### 4️⃣ useContext
+- Managing global state
+- Avoiding prop drilling
+- Sharing data between multiple components
+- Creating and using custom Context Providers
+
+Example use case:
+- Theme toggling
+- Authentication state
+- Global user data
+
+---
+
+## 📦 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/yourusername/react-hooks-practice.git
